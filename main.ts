@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 // shared badge for both the inviter and the friend, so one invitation turns
 // one daily visit into two.
 const SENTENCE =
-  "When a check-in invites a friend who checks in the next day, both profiles mint a shared Duo badge, so each invitation turns one daily visit into two.";
+  "When a check-in invites a friend who checks in the next day, both profiles mint a shared Duo badge, so one invitation mints two badges and turns one daily visit into two.";
 
 // Fail-loud guard: exactly one sentence, 1-240 chars, not only whitespace.
 const trimmed = SENTENCE.trim();
